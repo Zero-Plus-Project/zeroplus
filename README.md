@@ -13,23 +13,20 @@ Health · Psychology & Writing · Kathak · Singing · Vibe Coding
 Weight loss, nutrition experiments, and training progress.
 
 Watch the health log:
-https://youtube.com/YOUR_HEALTH_PLAYLIST
-
+https://www.youtube.com/playlist?list=PL3TkealkUObrDA3bNb2nBVotFjaPJr-gh
 ---
 
 ## Kathak
 Footwork drills and choreography practice.
 
 Watch Kathak practice:
-https://youtube.com/YOUR_KATHAK_PLAYLIST
-
+https://www.youtube.com/playlist?list=PL3TkealkUObrWtRSejg5AioL-SetBmALe
 ---
 
 ## Singing
 Voice training and song recordings.
-
+https://www.youtube.com/playlist?list=PL3TkealkUObqLc9uctIZEFOIad6ezB6IL
 Listen to singing practice:
-https://youtube.com/YOUR_SINGING_PLAYLIST
 
 ---
 
@@ -47,9 +44,16 @@ https://psychscape.blog
 Small tools and experiments built through vibe coding.
 
 GitHub:
-https://github.com/YOURUSERNAME
+https://github.com/zeroplusproject
 
 ---
+# Progress Ledger
+
+Health: 0  
+Kathak: 0  
+Singing: 0  
+Writing: 0  
+Projects: 0
 
 # Artifact Timeline
 
