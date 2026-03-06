@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ZeroPlus</title>
+
+<style>
+
+body{
+font-family: Arial;
+max-width:1100px;
+margin:auto;
+padding:40px;
+background:#fafafa;
+}
+
+h1{
+text-align:center;
+}
+
+.section{
+margin-top:60px;
+}
+
+.feed{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.tile-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.tile{
+background:white;
+padding:30px;
+text-align:center;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+text-decoration:none;
+color:black;
+font-size:20px;
+}
+
+.tile:hover{
+transform:translateY(-4px);
+}
+
+iframe{
+width:100%;
+height:200px;
+border:none;
+border-radius:10px;
+}
+
+.timeline{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>ZeroPlus</h1>
+
+<p style="text-align:center">
+A public experiment in developing capability from zero.
+</p>
+
+<!-- Practice feeds -->
+
+<div class="section">
+
+<h2>Practice Feeds</h2>
+
+<div class="feed">
+
+<div class="card">
+<h3>Health</h3>
+
+<iframe src="https://www.youtube.com/embed/videoseries?list=YOUR_HEALTH_PLAYLIST"></iframe>
+
+</div>
+
+<div class="card">
+<h3>Kathak</h3>
+
+<iframe src="https://www.youtube.com/embed/videoseries?list=YOUR_KATHAK_PLAYLIST"></iframe>
+
+</div>
+
+<div class="card">
+<h3>Singing</h3>
+
+<iframe src="https://www.youtube.com/embed/videoseries?list=YOUR_SINGING_PLAYLIST"></iframe>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Tiles -->
+
+<div class="section">
+
+<h2>Writing & Projects</h2>
+
+<div class="tile-grid">
+
+<a class="tile" href="https://psychscape.blog">
+Psychscape<br>
+<p style="font-size:14px">Psychology writing</p>
+</a>
+
+<a class="tile" href="https://github.com/YOURUSERNAME">
+GitHub<br>
+<p style="font-size:14px">Vibe coding projects</p>
+</a>
+
+</div>
+
+</div>
+
+<!-- Timeline -->
+
+<div class="section">
+
+<h2>Artifact Timeline</h2>
+
+<div class="timeline">
+
+01 — Health — Starting weight video<br>
+02 — Kathak — Tatkar first attempt<br>
+03 — Singing — Scale practice
+
+</div>
+
+</div>
+
+</body>
+</html>
