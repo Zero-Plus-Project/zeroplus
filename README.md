@@ -43,8 +43,7 @@ https://psychscape.blog
 
 Small tools and experiments built through vibe coding.
 
-GitHub:
-https://github.com/Zero-Plus-Project
+GitHub: https://github.com/Zero-Plus-Project
 
 ---
 # Progress Ledger
